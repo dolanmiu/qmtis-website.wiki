@@ -1,3 +1,4 @@
 Welcome to the QMTIS website wiki!
 
-To create a Report
+## Contents
+[How to create a Report](https://github.com/dolanmiu/qmtis-website/wiki/How-to-create-a-Report)
